@@ -7,12 +7,12 @@ Full-stack software developer based in Mendoza, Argentina. I build web and mobil
 - **Backend:** Python, Flask, REST APIs, SQLAlchemy, Alembic
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
 - **Mobile:** React Native, Expo
-- **Data and delivery:** PostgreSQL, Docker, Linux, CI/CD
+- **Cloud and delivery:** AWS (EC2, S3, IAM), PostgreSQL, Docker, Linux, CI/CD
 - **AI and computer vision:** LLM agents, tool calling, structured outputs, OpenCV, YOLO, ONNX
 
 ## Current focus
 
-I work on production systems that connect web interfaces, mobile clients, APIs, databases, and AI services. My recent work includes agent-based workflows, multimodal processing, authentication, and reliable background jobs.
+I work on production systems that connect web interfaces, mobile clients, APIs, databases, and AI services. My recent work includes agent-based workflows, multimodal processing, authentication, and reliable background jobs. I have used AWS EC2, S3, and IAM in production environments.
 
 ## Languages
 
